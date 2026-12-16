@@ -27,9 +27,9 @@ export default function Home() {
           <p className="dek">A new English translation of the complete visual novel, built for Réalta Nua Ultimate Edition and its original and all-ages versions.</p>
           <div className="hero-actions">
             <a className="button button-primary" href={patchDownloadUrl}>Download English patch <span aria-hidden="true">↓</span></a>
-            <a className="button button-secondary" href="script/">Script <span aria-hidden="true">→</span></a>
+            <a className="button button-secondary" href="script/">Read script <span aria-hidden="true">→</span></a>
           </div>
-          <p className="compatibility">15.8 MB · <a href={releaseNotesUrl}>Release notes</a> · Patch version v1.3.2 · Windows · Réalta Nua Ultimate Edition required · <a href="#install">Installation instructions</a></p>
+          <p className="compatibility">Réalta Nua Ultimate Edition required · Windows · 15.8 MB · <a href="#install">Installation instructions</a> · <a href={releaseNotesUrl}>Release notes</a></p>
         </div>
         <div aria-hidden="true" />
       </div>
@@ -38,9 +38,9 @@ export default function Home() {
     <section className="release-strip" id="release" aria-label="Release information">
       <div className="shell release-grid">
         {[
-          ["Version", "v1.3.2"],
-          ["Script coverage", "Original + all-ages"],
-          ["Passages", pageCount.toLocaleString()],
+          ["Patch version", "v1.3.2"],
+          ["Coverage", "Original + all-ages"],
+          ["Reader passages", pageCount.toLocaleString()],
           ["Status", "Released"],
         ].map(([label, value]) => <div key={label}><span className="release-label">{label}</span><strong className={label === "Status" ? "release-status" : undefined}>{value}</strong></div>)}
       </div>
@@ -88,7 +88,8 @@ export default function Home() {
         <div><dt>Translator</dt><dd>GPT-6 Astra</dd></div>
         <div><dt>Special Thanks</dt><dd>gambs</dd></div>
       </dl>
-    </section>
+        <p className="report-link">Found a problem? <a href="mailto:mao-tls@proton.me">Email MAO</a> with the patch version and operating system and a screenshot or passage link.</p>
+      </section>
     <SiteFooter />
   </main>;
 }

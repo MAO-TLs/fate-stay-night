@@ -12,7 +12,11 @@ export function JapaneseText({text}: {text:string}) {
     nodes.push(source.slice(cursor, match.index));
     const count = Number(/\bchar=(\d+)/.exec(match[3])?.[1] ?? 1);
     const base = Array.from(source.slice(pattern.lastIndex)).slice(0, count).join("");
-    nodes.push(<ruby key={match.index}>{base}<rp>(</rp><rt>{match[1] ?? match[2]}</rt><rp>)</rp></ruby>);
+    const reading = match[1] ?? match[2];
+    const ruby = <ruby key={match.index}>{base}<rp>(</rp><rt>{reading}</rt><rp>)</rp></ruby>;
+    nodes.push(count > 13 || Array.from(reading).length > 22
+      ? <span key={match.index} className="long-reading">{ruby}</span>
+      : ruby);
     cursor = pattern.lastIndex + base.length;
     pattern.lastIndex = cursor;
   }

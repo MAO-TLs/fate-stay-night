@@ -5,6 +5,7 @@ import "./mao-publication-template.css";
 import "./mao-reader-template.css";
 import "./fate-theme.css";
 import "./audit.css";
+import "./publication-v2.css";
 export const metadata: Metadata = {
   title: { default: "Fate/stay night English Translation | MAO", template: "%s | MAO Translations" },
   description: "Download the MAO English patch for Fate/stay night Réalta Nua Ultimate Edition, or read both editions beside the Japanese script.",
