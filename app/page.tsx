@@ -86,7 +86,7 @@ export default function Home() {
       <dl className="credits">
         <div><dt>Project Lead</dt><dd>MAO</dd></div>
         <div><dt>Translator</dt><dd>GPT-6 Astra</dd></div>
-        <div><dt>Special Thanks</dt><dd>gambs</dd></div>
+        <div><dt>Special Thanks</dt><dd>The People</dd></div>
       </dl>
         <p className="report-link">Found a problem? <a href="mailto:mao-tls@proton.me">Email MAO</a> with the patch version and operating system and a screenshot or passage link.</p>
       </section>
